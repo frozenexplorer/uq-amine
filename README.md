@@ -103,7 +103,8 @@ python -m http.server 8000        # from the repository root
 
 It must be served over HTTP: browsers block a page opened directly from disk (`file://`) from
 reading the CSV files. `python -m src.viz.site_data` (also run by `run_all.py`) regenerates the
-site's own data in `site/data/`.
+site's own data in `site/data/`. See [`site/README.md`](site/README.md) for the site's sections,
+data files, layout and hosting.
 
 ## What the pipeline does
 
